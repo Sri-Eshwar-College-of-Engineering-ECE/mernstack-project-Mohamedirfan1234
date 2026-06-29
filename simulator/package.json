@@ -1,0 +1,26 @@
+{
+  "name": "esp32-simulator",
+  "version": "1.0.0",
+  "description": "ESP32 Health Monitor Simulator with Firebase integration",
+  "type": "module",
+  "main": "esp32-simulator.js",
+  "scripts": {
+    "start": "node esp32-simulator.js",
+    "historical": "node esp32-simulator.js --historical 24",
+    "historical-week": "node esp32-simulator.js --historical 168",
+    "stop": "node stop-simulator.js"
+  },
+  "dependencies": {
+    "firebase": "^10.7.1"
+  },
+  "keywords": [
+    "esp32",
+    "simulator",
+    "health-monitor",
+    "firebase",
+    "iot",
+    "encryption"
+  ],
+  "author": "Smart Gateway IoT Team",
+  "license": "MIT"
+}

@@ -1,0 +1,38 @@
+# Dependencies
+node_modules
+.venv
+env
+.env
+.env.local
+.env.*.local
+
+# Firebase
+.firebase
+active_resource.google.json
+serviceAccountKey.json
+
+# Build and Production
+dist
+dist-ssr
+build
+out
+.next
+
+# Project-specific
+backend/serviceAccountKey.json
+backend/*.json
+!backend/*.example.json
+!backend/serviceAccountKey.json.example
+
+# IDEs
+.vscode
+.idea
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS Files
+.DS_Store
+Thumbs.db
